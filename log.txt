@@ -137,3 +137,6 @@ Heute gibt es keinen Speiseplan (Mensa geschlossen oder Wochenende).
 === Mensa-Speiseplan vom 08.12.2026 (Stand: 2026-12-08 19:57:08) ===
 Heute gibt es keinen Speiseplan (Mensa geschlossen oder Wochenende).
 
+=== Mensa-Speiseplan vom 09.12.2026 (Stand: 2026-12-09 22:59:02) ===
+Heute gibt es keinen Speiseplan (Mensa geschlossen oder Wochenende).
+
